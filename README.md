@@ -40,7 +40,7 @@ OH MY GOD IS THAT THE RED MIST????
 [@Sk1ttlezWasHere](https://github.com/Sk1ttlezWasH3re)
 > The Perseverant Hue .
 
-[@bleeding-memory](https://github.com/bleeding-memory)
+[@bleeding-memory](https://github.com/memorymemorymemory)
 > A Memorable Mentor . (AKA: THE telamon)</details>
 
 #
